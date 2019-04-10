@@ -14,7 +14,7 @@
       "^.+\\.vue$": "vue-jest"
     },
     "globals": {
-      "API_BASE_URL": "http://test.com"
+      "MY_GLOBAL_VARIABLE": "http://test.com"
     }
 ```
 
