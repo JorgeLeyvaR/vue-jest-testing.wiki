@@ -1,5 +1,7 @@
+**One of the options allowed when mounting a component is mocks. We can used 
+to mock global injections like the $router in this example**
 ```js
-it('Should call router when edit is clicked', async () => {
+it('Should call router when edit is clicked', () => {
     expect.assertions(1)
     //Set up
     //Creates a mock to pass to the modal component    
